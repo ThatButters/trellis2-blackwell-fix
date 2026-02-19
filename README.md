@@ -98,7 +98,7 @@ The result is a watertight mesh suitable for 3D printing. Surface detail is limi
 
 ```bash
 # Clone this repo
-git clone https://github.com/YOUR_USERNAME/trellis2-blackwell-fix
+git clone https://github.com/ThatButters/trellis2-blackwell-fix
 cd trellis2-blackwell-fix
 
 # Install dependencies (assumes TRELLIS.2 is already set up)

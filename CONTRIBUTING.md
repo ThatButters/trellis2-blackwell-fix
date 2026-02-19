@@ -36,7 +36,7 @@ This has only been tested on RTX 5070 Ti. Confirmation on RTX 5070, 5080, and 50
 ## Development Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/trellis2-blackwell-fix
+git clone https://github.com/ThatButters/trellis2-blackwell-fix
 cd trellis2-blackwell-fix
 
 # Requires a working TRELLIS.2 installation
